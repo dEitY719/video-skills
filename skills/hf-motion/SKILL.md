@@ -8,6 +8,7 @@ description: >-
   "make my kinetic intro video". Needs the official hyperframes plugin. Not
   for freeform video (hyperframes:motion-graphics), site launch videos
   (hyperframes:product-launch-video) or planned recipes.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Skill, AskUserQuestion
 compatibility:
